@@ -13,4 +13,4 @@ Name | Description
 **Database** | Details on the support
 **Smart Save** | Details on the support
 **Auto Binding** | Details on the support
-<> **Files** | Details on the support
+**Files** | Details on the support
