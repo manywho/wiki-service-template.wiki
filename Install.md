@@ -1,5 +1,5 @@
-### Installing the Application Service
+#### Installing the Application Service
 
-#### Intro
+##### Intro
 
 Information about how to install the service
