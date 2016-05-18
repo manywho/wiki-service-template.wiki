@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Configuration**
+
 #### Configuration
 
 When installing the Service, you should use the following settings:

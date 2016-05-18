@@ -1,3 +1,5 @@
+> [Wiki](Home) ▸ **Install**
+
 #### Installing the Application Service
 
 ##### Intro

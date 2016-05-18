@@ -10,4 +10,4 @@ Service Name
 - [[Types]]
 - [[Actions]]
 - [[Code]]
-- [[Possibilities title |Possibilities]]
+- [[How Tos |HowTos]]
