@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Features**
+> [Home](Home) ▸ **Features**
 
 #### Features
 

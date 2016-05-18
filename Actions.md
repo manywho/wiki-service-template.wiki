@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Actions**
+> [Home](Home) ▸ **Actions**
 
 #### Actions
 

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ [[HowTos]] ▸ **How To title**
+> [Home](Home) ▸ [[HowTos]] ▸ **How To title**
 
 ##### How To title
 
