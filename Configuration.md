@@ -1,4 +1,4 @@
-> [Home](Home) ▸ **Configuration**
+> [Wiki](Home) ▸ **Configuration**
 
 #### Configuration
 

@@ -1,4 +1,4 @@
-> [Home](Home) ▸ **Types**
+> [Wiki](Home) ▸ **Types**
 
 #### Types
 

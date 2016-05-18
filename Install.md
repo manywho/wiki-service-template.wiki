@@ -1,4 +1,4 @@
-> [Home](Home) ▸ **Install**
+> [Wiki](Home) ▸ **Install**
 
 #### Installing the Application Service
 

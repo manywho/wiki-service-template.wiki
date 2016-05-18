@@ -1,4 +1,4 @@
-> [Home](Home) ▸ **How Tos**
+> [Wiki](Home) ▸ **How Tos**
 
 #### How Tos
 

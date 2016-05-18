@@ -1,4 +1,4 @@
-> [Home](Home) ▸ **Code**
+> [Wiki](Home) ▸ **Code**
 
 #### Code
 
